@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Soal Asesmen Sumatif Akhir Semester Matematika Kelas 3 SD</title>
+    
+    <!-- Open Graph Metatags -->
+    <meta property="og:title" content="Latihan Soal Asesmen Sumatif Akhir Semester Matematika Kelas 3 SD">
+    <meta property="og:description" content="Latihan soal interaktif persiapan ujian akhir semester Matematika Kelas 3 SD lengkap dengan pembahasan.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/6194/6194460.png">
+    <meta property="og:url" content="#">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.35);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --primary-grad: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 50%, #A18CD1 100%);
+        }
+
+        body {
+            background: var(--primary-grad);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-bottom: 40px;
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .page.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .subtopic-list {
+            list-style: none;
+            padding: 0;
+            display: inline-block;
+            text-align: left;
+        }
+        .subtopic-list li {
+            background: rgba(255, 255, 255, 0.5);
+            margin: 8px 0;
+            padding: 10px 16px;
+            border-radius: 12px;
+            backdrop-filter: blur(4px);
+            font-weight: 500;
+        }
+
+        .option-card {
+            background: rgba(255, 255, 255, 0.65);
+            border: 2px solid transparent;
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin: 10px 0;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-size: 1.05rem;
+        }
+        .option-card:hover {
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .option-card.selected {
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+            color: white;
+            border-color: #fff;
+            box-shadow: 0 6px 15px rgba(79, 172, 254, 0.4);
+        }
+
+        .btn-custom {
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+            border: none;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+        .btn-custom:hover, .btn-custom:focus {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0, 242, 254, 0.4);
+            color: white;
+        }
+        .btn-outline-custom {
+            border: 2px solid rgba(255,255,255,0.7);
+            color: #fff;
+            background: transparent;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-outline-custom:hover {
+            background: rgba(255,255,255,0.3);
+            color: #fff;
+        }
+
+        .score-display { font-size: 3.5rem; font-weight: 800; line-height: 1; }
+        .modal-content.glass-card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(15px); }
+        
+        /* Image placeholder styling */
+        .question-img { max-width: 100%; height: auto; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+<div class="container py-4">
+    <!-- HALAMAN 1: BERANDA -->
+    <div id="page1" class="page active glass-card p-4 p-md-5 text-center mx-auto" style="max-width: 700px;">
+        <i class="fas fa-graduation-cap fa-4x mb-3 text-warning drop-shadow"></i>
+        <h2 class="mb-2 fw-bold text-dark">Latihan Soal Asesmen Sumatif Akhir Semester</h2>
+        <h4 class="mb-4 text-primary fw-semibold">Matematika Kelas 3 SD</h4>
+        
+        <div class="mb-4">
+            <h5 class="mb-3 fw-bold"><i class="fas fa-book-open me-2"></i>Materi yang Diujikan:</h5>
+            <ul class="subtopic-list">
+                <li><i class="fas fa-check-circle text-success me-2"></i> Penjumlahan & Pengurangan</li>
+                <li><i class="fas fa-check-circle text-success me-2"></i> Perkalian & Pembagian</li>
+                <li><i class="fas fa-check-circle text-success me-2"></i> Nilai Tempat & Pecahan Sederhana</li>
+                <li><i class="fas fa-check-circle text-success me-2"></i> Pengukuran Panjang & Waktu</li>
+                <li><i class="fas fa-check-circle text-success me-2"></i> Bangun Datar & Penyajian Data</li>
+            </ul>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <input type="text" id="studentName" class="form-control form-control-lg mb-3 text-center shadow-sm" placeholder="Masukkan Nama Siswa" autocomplete="off">
+                <button class="btn btn-custom w-100 py-3 fs-5" onclick="startQuiz()">
+                    <i class="fas fa-play me-2"></i>Mulai Kuis
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HALAMAN 2: QUIZ -->
+    <div id="page2" class="page glass-card p-4 p-md-5 mx-auto" style="max-width: 750px;">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="m-0 fw-bold">Soal <span id="qNumber" class="text-primary">1</span>/10</h4>
+            <span class="badge bg-light text-dark p-2 fs-6 shadow-sm">Progress: <span id="progressCount">0</span>/10</span>
+        </div>
+        
+        <div id="questionContainer" class="mb-4">
+            <!-- Gambar soal akan dirender di sini jika ada -->
+            <div id="imgContainer"></div>
+            <h5 class="fw-bold text-dark fs-5" id="questionText"></h5>
+        </div>
+
+        <div id="optionsContainer" class="mb-4">
+            <!-- Opsi akan dirender di sini -->
+        </div>
+
+        <div class="d-flex justify-content-between gap-3 mt-4">
+            <button class="btn btn-outline-dark px-4 rounded-pill" id="prevBtn" onclick="navigateQuestion(-1)" disabled>
+                <i class="fas fa-arrow-left me-2"></i>Sebelumnya
+            </button>
+            <button class="btn btn-custom px-4 rounded-pill" id="nextBtn" onclick="navigateQuestion(1)">
+                Selanjutnya <i class="fas fa-arrow-right ms-2"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- HALAMAN 3: HASIL -->
+    <div id="page3" class="page glass-card p-4 p-md-5 text-center mx-auto" style="max-width: 700px;">
+        <h2 class="mb-2 fw-bold">Hasil Kuis</h2>
+        <h4 class="mb-4 text-secondary">Nama: <span id="resultName" class="text-primary fw-bold"></span></h4>
+        
+        <div class="score-display text-primary mb-2" id="finalScore">0</div>
+        <p class="fs-5 mb-4">Skor Akhir Anda (Maks 100)</p>
+
+        <div id="summaryContainer" class="text-start mb-4 mx-auto" style="max-width: 600px;">
+            <!-- Rangkuman jawaban -->
+        </div>
+
+        <div class="d-flex gap-2 justify-content-center flex-wrap">
+            <button class="btn btn-custom" onclick="showExplanationModal()">
+                <i class="fas fa-book-open me-2"></i>Lihat Pembahasan
+            </button>
+            <button class="btn btn-outline-custom" onclick="restartQuiz()">
+                <i class="fas fa-redo me-2"></i>Ulangi Kuis
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PEMBAHASAN -->
+<div class="modal fade" id="explanationModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold"><i class="fas fa-lightbulb me-2 text-warning"></i>Pembahasan Soal</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Konten pembahasan -->
+            </div>
+            <div class="modal-footer border-0">
+                <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // DATA SOAL
+    const questions = [
+        {
+            id: 1, category: "Penjumlahan",
+            question: "Di kebun sekolah terdapat 238 bunga mawar dan 157 bunga melati. Berapa jumlah seluruh bunga?",
+            options: ["A. 385", "B. 395", "C. 405", "D. 415"],
+            answer: "B",
+            explanation: "238 + 157 = 395<br>  238<br>+ 157<br>-----<br>  395"
+        },
+        {
+            id: 2, category: "Pengurangan",
+            question: "Pak Budi mempunyai 480 telur ayam. Sebanyak 165 telur dijual. Berapa sisa telur Pak Budi?",
+            options: ["A. 305", "B. 315", "C. 325", "D. 335"],
+            answer: "B",
+            explanation: "480 − 165 = 315<br>  480<br>- 165<br>-----<br>  315"
+        },
+        {
+            id: 3, category: "Perkalian",
+            question: "Satu rak berisi 7 buku. Jika ada 9 rak, jumlah seluruh buku adalah ....",
+            options: ["A. 56", "B. 63", "C. 72", "D. 81"],
+            answer: "B",
+            explanation: "9 × 7 = 63"
+        },
+        {
+            id: 4, category: "Pembagian",
+            question: "Ada 32 kue yang akan dimasukkan ke dalam 4 piring sama banyak. Setiap piring berisi ....",
+            options: ["A. 6 kue", "B. 7 kue", "C. 8 kue", "D. 9 kue"],
+            answer: "C",
+            explanation: "32 ÷ 4 = 8<br>Jadi setiap piring berisi 8 kue."
+        },
+        {
+            id: 5, category: "Nilai Tempat",
+            question: "Bilangan 684 terdiri atas ....",
+            options: ["A. 6 ratusan, 8 puluhan, 4 satuan", "B. 6 puluhan, 8 ratusan, 4 satuan", "C. 6 ratusan, 8 satuan, 4 puluhan", "D. 6 satuan, 8 puluhan, 4 ratusan"],
+            answer: "A",
+            explanation: "684 = 600 + 80 + 4<br>Jadi terdiri dari 6 ratusan, 8 puluhan, 4 satuan."
+        },
+        {
+            id: 6, category: "Pengukuran Panjang",
+            question: "Tinggi pohon mangga adalah 3 meter. Tinggi pagar sekolah adalah 150 cm. Benda yang lebih tinggi adalah ....",
+            options: ["A. Pagar sekolah", "B. Pohon mangga", "C. Sama tinggi", "D. Tidak bisa dibandingkan"],
+            answer: "B",
+            explanation: "3 meter = 300 cm<br>Karena: 300 cm > 150 cm<br>Maka pohon mangga lebih tinggi."
+        },
+        {
+            id: 7, category: "Pengukuran Waktu",
+            question: "Film dimulai pukul 14.00 dan selesai pukul 15.45. Lama film diputar adalah ....",
+            options: ["A. 1 jam", "B. 1 jam 15 menit", "C. 1 jam 30 menit", "D. 1 jam 45 menit"],
+            answer: "D",
+            explanation: "14.00 → 15.00 = 1 jam<br>15.00 → 15.45 = 45 menit<br>Total = 1 jam 45 menit"
+        },
+        {
+            id: 8, category: "Pecahan Sederhana",
+            question: "Sebuah semangka dipotong menjadi 6 bagian sama besar. Ani memakan 2 bagian. Pecahan bagian semangka yang dimakan Ani adalah ....",
+            options: ["A. 2/4", "B. 2/5", "C. 2/6", "D. 2/7"],
+            answer: "C",
+            explanation: "• Bagian dimakan = 2<br>• Jumlah seluruh bagian = 6<br>Maka pecahannya: 2/6"
+        },
+        {
+            id: 9, category: "Bangun Datar",
+            question: "Bangun datar yang mempunyai 3 sisi dan 3 sudut adalah ....",
+            options: ["A. Persegi", "B. Segitiga", "C. Lingkaran", "D. Persegi panjang"],
+            answer: "B",
+            explanation: "Segitiga memiliki:<br>• 3 sisi<br>• 3 sudut"
+        },
+        {
+            id: 10, category: "Penyajian Data Sederhana",
+            question: "Data hewan peliharaan siswa:<br>• Kucing = 7 siswa<br>• Burung = 5 siswa<br>• Ikan = 9 siswa<br>Hewan peliharaan yang paling sedikit dimiliki siswa adalah ....",
+            options: ["A. Kucing", "B. Burung", "C. Ikan", "D. Semua sama"],
+            answer: "B",
+            explanation: "Jumlah paling sedikit adalah 5 siswa, yaitu yang memelihara burung."
+        }
+    ];
+
+    // STATE
+    let currentIdx = 0;
+    let userAnswers = new Array(questions.length).fill(null);
+    let studentName = "";
+
+    // FUNGSI UTAMA
+    function startQuiz() {
+        const nameInput = document.getElementById('studentName').value.trim();
+        if (!nameInput) {
+            alert("Mohon masukkan nama Anda terlebih dahulu!");
+            return;
+        }
+        studentName = nameInput;
+        switchPage('page1', 'page2');
+        renderQuestion();
+    }
+
+    function switchPage(from, to) {
+        document.getElementById(from).classList.remove('active');
+        document.getElementById(to).classList.add('active');
+    }
+
+    function renderQuestion() {
+        const q = questions[currentIdx];
+        document.getElementById('qNumber').textContent = currentIdx + 1;
+        document.getElementById('progressCount').textContent = userAnswers.filter(a => a !== null).length;
+        
+        // Render gambar jika ada (kosongkan jika tidak)
+        const imgContainer = document.getElementById('imgContainer');
+        imgContainer.innerHTML = q.image ? `<img src="${q.image}" class="question-img" alt="Gambar Soal">` : '';
+        
+        document.getElementById('questionText').innerHTML = q.question;
+
+        let optsHtml = '';
+        q.options.forEach(opt => {
+            const letter = opt.charAt(0);
+            const isSelected = userAnswers[currentIdx] === letter;
+            optsHtml += `<div class="option-card ${isSelected ? 'selected' : ''}" onclick="selectOption('${letter}', this)">${opt}</div>`;
+        });
+        document.getElementById('optionsContainer').innerHTML = optsHtml;
+
+        // Atur tombol navigasi
+        document.getElementById('prevBtn').disabled = currentIdx === 0;
+        const nextBtn = document.getElementById('nextBtn');
+        if (currentIdx === questions.length - 1) {
+            nextBtn.innerHTML = 'Selesai <i class="fas fa-check ms-2"></i>';
+            nextBtn.classList.replace('btn-custom', 'btn-success');
+        } else {
+            nextBtn.innerHTML = 'Selanjutnya <i class="fas fa-arrow-right ms-2"></i>';
+            nextBtn.classList.replace('btn-success', 'btn-custom');
+        }
+    }
+
+    function selectOption(letter, el) {
+        userAnswers[currentIdx] = letter;
+        document.querySelectorAll('.option-card').forEach(card => card.classList.remove('selected'));
+        el.classList.add('selected');
+        document.getElementById('progressCount').textContent = userAnswers.filter(a => a !== null).length;
+    }
+
+    function navigateQuestion(dir) {
+        if (dir === 1 && currentIdx === questions.length - 1) {
+            finishQuiz();
+            return;
+        }
+        currentIdx += dir;
+        renderQuestion();
+    }
+
+    function finishQuiz() {
+        let score = 0;
+        let summaryHtml = `
+            <div class="table-responsive">
+                <table class="table table-light table-striped align-middle">
+                    <thead class="table-dark">
+                        <tr><th>No</th><th>Jawaban Anda</th><th>Kunci</th><th>Status</th></tr>
+                    </thead><tbody>`;
+        
+        questions.forEach((q, i) => {
+            const isCorrect = userAnswers[i] === q.answer;
+            if (isCorrect) score++;
+            summaryHtml += `
+                <tr>
+                    <td>${i+1}</td>
+                    <td class="fw-bold">${userAnswers[i] || '-'}</td>
+                    <td>${q.answer}</td>
+                    <td><span class="badge ${isCorrect ? 'bg-success' : 'bg-danger'} px-3 py-2">${isCorrect ? 'Benar' : 'Salah'}</span></td>
+                </tr>`;
+        });
+        summaryHtml += '</tbody></table></div>';
+
+        document.getElementById('resultName').textContent = studentName;
+        document.getElementById('finalScore').textContent = Math.round((score / questions.length) * 100);
+        document.getElementById('summaryContainer').innerHTML = summaryHtml;
+
+        switchPage('page2', 'page3');
+    }
+
+    function showExplanationModal() {
+        let html = '';
+        questions.forEach((q, i) => {
+            const isCorrect = userAnswers[i] === q.answer;
+            html += `
+            <div class="mb-4 p-3 rounded-3" style="background: rgba(255,255,255,0.5);">
+                <h6 class="fw-bold mb-2">Soal ${i+1} <span class="badge bg-secondary ms-2">${q.category}</span></h6>
+                <p class="mb-2">${q.question}</p>
+                <div class="d-flex gap-3 mb-2 flex-wrap">
+                    <span><strong>Jawaban Anda:</strong> ${userAnswers[i] || 'Tidak dijawab'} 
+                        <span class="badge ${isCorrect ? 'bg-success' : 'bg-danger'} ms-1">${isCorrect ? 'Benar' : 'Salah'}</span>
+                    </span>
+                    <span><strong>Kunci:</strong> ${q.answer}</span>
+                </div>
+                <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.7); border-left: 4px solid #00f2fe;">
+                    <strong><i class="fas fa-comment-dots text-primary me-1"></i>Pembahasan:</strong><br>
+                    <div class="mt-1">${q.explanation}</div>
+                </div>
+            </div>`;
+        });
+        document.getElementById('modalBody').innerHTML = html;
+        new bootstrap.Modal(document.getElementById('explanationModal')).show();
+    }
+
+    function restartQuiz() {
+        currentIdx = 0;
+        userAnswers = new Array(questions.length).fill(null);
+        document.getElementById('studentName').value = '';
+        switchPage('page3', 'page1');
+    }
+</script>
+
+</body>
+</html>
